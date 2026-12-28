@@ -140,7 +140,7 @@ modules:
     sources:
       - type: file
         url: https://github.com/browseros-ai/BrowserOS/releases/download/v0.51.0/BrowserOS_v0.51.0_amd64.deb
-        sha256: 9d85e5c679b64ce15916e2ba237adbef45c53cf15240480863c92e75442b4358
+        sha256: 31efc27e58d71b9e3b3cb8b2a2291b4098f19d33d5a77b2a7caf3fb585f01795
         dest-filename: browseros.deb
         only-arches: [x86_64]
       - type: file
